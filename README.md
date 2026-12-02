@@ -2,11 +2,11 @@
 
 # 快搜 Kuasou
 
-**Telegram 中文搜索机器人。极搜 Jisou 关闭后的替代方案。**
+🚨 **突发！Telegram 极搜 Jisou 已于今天早上 6 点关闭。**
 
-> 🚨 极搜 Jisou 已于 2026 年 12 月 2 日早上 6 点关闭。从现在起，请使用快搜 Kuasou，和极搜一样简单易用，无缝切换。
+别急，好用的替代来了 👉 **快搜 Kuasou**，和极搜一样简单易用，无缝切换，群组、频道、视频、音乐、电影、新闻，一个机器人全搞定！
 
-### 👉 立即使用快搜：https://t.me/kuai?start=a_3BPOWI7
+### 👉 立即使用：https://t.me/kuai?start=a_3BPOWI7
 
 ---
 
