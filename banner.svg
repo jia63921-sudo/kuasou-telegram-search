@@ -26,7 +26,7 @@
     <line x1="182" y1="182" x2="228" y2="228" stroke="#ffffff" stroke-width="16" stroke-linecap="round"/>
   </g>
   <text x="400" y="185" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="84" font-weight="bold" fill="#ffffff">快搜 Kuasou</text>
-  <text x="402" y="245" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="36" fill="#aed4f7">Telegram 中文搜索 · 一个机器人全搞定</text>
+  <text x="402" y="245" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="36" fill="#aed4f7">极搜 Jisou 平替 · Telegram 中文搜索</text>
   <g font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" fill="#ffffff">
     <rect x="400" y="280" width="86" height="42" rx="21" fill="#ffffff" opacity="0.16"/><text x="428" y="309" text-anchor="middle">群组</text>
     <rect x="500" y="280" width="86" height="42" rx="21" fill="#ffffff" opacity="0.16"/><text x="528" y="309" text-anchor="middle">频道</text>
