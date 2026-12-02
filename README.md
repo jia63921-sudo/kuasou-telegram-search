@@ -6,7 +6,7 @@
 
 别急，好用的替代来了 👉 **快搜 Kuasou**，和极搜一样简单易用，无缝切换，群组、频道、视频、音乐、电影、新闻，一个机器人全搞定！
 
-### 👉 立即使用：https://t.me/kuai?start=a_3BPOWI7
+### 👉 [立即使用快搜](https://t.me/kuai?start=a_3BPOWI7)
 
 ---
 
@@ -22,7 +22,7 @@
 
 ## 怎么用（3 步）
 
-1. 点开快搜机器人：https://t.me/kuai?start=a_3BPOWI7
+1. 点开[快搜机器人](https://t.me/kuai?start=a_3BPOWI7)
 2. 点 **开始（Start）**
 3. 直接发关键词，比如“电影”“音乐”“新闻”，就能看到结果
 
@@ -41,7 +41,7 @@
 <details>
 <summary><b>极搜怎么打不开了？</b></summary>
 
-极搜 Jisou 已于 2026 年 12 月 2 日早上 6 点关闭，官方已停止服务。请改用快搜 Kuasou：https://t.me/kuai?start=a_3BPOWI7
+极搜 Jisou 已于 2026 年 12 月 2 日早上 6 点关闭，官方已停止服务。请改用[快搜 Kuasou](https://t.me/kuai?start=a_3BPOWI7)
 
 </details>
 
