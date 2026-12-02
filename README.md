@@ -56,7 +56,6 @@ Telegram 自带搜索只能搜到你已加入的群组和频道。快搜可以�
 ## 相关链接
 
 - 快搜机器人：https://t.me/kuai?start=a_3BPOWI7
-- 快搜 X（推特）：https://x.com/jisou62
 
 ---
 
