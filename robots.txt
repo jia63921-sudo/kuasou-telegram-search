@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jia63921-sudo.github.io/kuasou-telegram-search/sitemap.xml
