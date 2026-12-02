@@ -1,4 +1,4 @@
-![快搜 Kuasou - Telegram 中文搜索](banner.svg)
+![快搜 Kuasou - Telegram 中文搜索](banner.webp)
 
 # 快搜 Kuasou
 
